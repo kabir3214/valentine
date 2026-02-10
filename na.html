@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Nida ❤️ | Kabir's Secret Valentine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary: #ff4d6d;
+            --secondary: #c9184a;
+            --light: #fff0f3;
+            --dark: #590d22;
+            --accent: #ff8fa3;
+            --gold: #ffd166;
+            --navy: #1d3557;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+            color: #fff;
+            overflow-x: hidden;
+            line-height: 1.6;
+            position: relative;
+        }
+
+        /* Animated Star Background */
+        .stars-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        .star {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        /* Moon */
+        .moon {
+            position: fixed;
+            top: 50px;
+            right: 50px;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #f0f0f0, #d4d4d4);
+            border-radius: 50%;
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.5);
+            z-index: -1;
+            animation: moonGlow 4s infinite alternate;
+        }
+
+        @keyframes moonGlow {
+            0% { box-shadow: 0 0 40px rgba(255, 255, 255, 0.5); }
+            100% { box-shadow: 0 0 60px rgba(255, 255, 255, 0.8); }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            padding: 15px 0;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid rgba(255, 77, 109, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 32px;
+            color: var(--primary);
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255, 77, 109, 0.5);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+            padding: 5px 10px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: all 0.3s;
+            transform: translateX(-50%);
+        }
+
+        .nav-links a:hover::after {
+            width: 80%;
+        }
+
+        /* Sections */
+        section {
+            min-height: 100vh;
+            padding: 120px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.8rem;
+            color: var(--gold);
+            margin-bottom: 60px;
+            text-align: center;
+            position: relative;
+            text-shadow: 0 0 20px rgba(255, 209, 102, 0.3);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+
+        /* Hero Section */
+        #hero {
+            text-align: center;
+            background: radial-gradient(ellipse at center, rgba(255, 77, 109, 0.1) 0%, transparent 70%);
+        }
+
+        .hero-content {
+            animation: fadeInUp 1.5s ease-out;
+            max-width: 800px;
+        }
+
+        .names {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .name-box {
+            padding: 20px 40px;
+            border-radius: 20px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .kabir {
+            background: linear-gradient(135deg, rgba(29, 53, 87, 0.8), rgba(26, 26, 46, 0.9));
+            border: 2px solid var(--primary);
+            color: white;
+        }
+
+        .nida {
+            background: linear-gradient(135deg, rgba(255, 77, 109, 0.8), rgba(201, 24, 74, 0.9));
+            border: 2px solid var(--gold);
+            color: white;
+        }
+
+        .heart-connector {
+            font-size: 2.5rem;
+            color: var(--primary);
+            animation: beat 1.2s infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            background: linear-gradient(45deg, var(--primary), var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+            text-shadow: 0 0 30px rgba(255, 77, 109, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 700px;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .secret-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 1rem;
+            margin-top: 20px;
+            border: 1px solid var(--gold);
+            box-shadow: 0 0 20px rgba(255, 77, 109, 0.3);
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 50px auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: linear-gradient(180deg, var(--primary), transparent);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin: 40px 0;
+            position: relative;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s ease;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .timeline-content {
+            width: 45%;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 77, 109, 0.2);
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 55%;
+        }
+
+        .timeline-date {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .timeline-content h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .timeline-content p {
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.7;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background: var(--primary);
+            border: 4px solid var(--gold);
+            border-radius: 50%;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+            box-shadow: 0 0 20px var(--primary);
+        }
+
+        /* Memory Gallery */
+        .memory-container {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .memory-card {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            border: 1px solid rgba(255, 77, 109, 0.2);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transform: translateX(-100px);
+            transition: all 1s ease;
+        }
+
+        .memory-card.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .memory-card:nth-child(even) {
+            flex-direction: row-reverse;
+            transform: translateX(100px);
+        }
+
+        .memory-card:nth-child(even).visible {
+            transform: translateX(0);
+        }
+
+        .memory-image {
+            flex: 1;
+            min-height: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .memory-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .memory-image:hover img {
+            transform: scale(1.1);
+        }
+
+        .memory-text {
+            flex: 1;
+        }
+
+        .memory-text h3 {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .memory-text p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Love Reasons */
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .reason-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 77, 109, 0.2);
+            transition: all 0.4s;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .reason-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reason-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.2);
+        }
+
+        .reason-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .reason-card h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        /* Secret Message */
+        .secret-container {
+            max-width: 700px;
+            text-align: center;
+            background: rgba(26, 26, 46, 0.8);
+            padding: 50px;
+            border-radius: 30px;
+            border: 2px solid rgba(255, 77, 109, 0.3);
+            box-shadow: 0 0 50px rgba(255, 77, 109, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .secret-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 77, 109, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .password-form {
+            margin: 40px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .password-input {
+            padding: 18px 25px;
+            width: 250px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid var(--primary);
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            text-align: center;
+            margin-right: 15px;
+            transition: all 0.3s;
+        }
+
+        .password-input:focus {
+            outline: none;
+            box-shadow: 0 0 20px rgba(255, 77, 109, 0.5);
+        }
+
+        .password-btn {
+            padding: 18px 35px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .password-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(255, 77, 109, 0.5);
+        }
+
+        .hidden-message {
+            display: none;
+            margin-top: 40px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            animation: fadeIn 1s;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(26, 26, 46, 0.9);
+            margin-top: 80px;
+            border-top: 1px solid rgba(255, 77, 109, 0.3);
+            position: relative;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .final-message {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+            }
+            
+            .timeline-dot {
+                left: 30px;
+            }
+            
+            .memory-card {
+                flex-direction: column;
+            }
+            
+            .memory-card:nth-child(even) {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .names {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="stars-bg" id="stars-container"></div>
+    <div class="moon"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Nida ❤️ Kabir</div>
+            <div class="nav-links">
+                <a href="#hero">Our Secret</a>
+                <a href="#story">Two Meetings</a>
+                <a href="#reasons">Why Nida?</a>
+                <a href="#future">Dreams Together</a>
+                <a href="#secret">Secret Message</a>
+                <a href="#letter">My Heart</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="names">
+                <div class="name-box kabir">Kabir</div>
+                <div class="heart-connector">❤️</div>
+                <div class="name-box nida">Nida</div>
+            </div>
+            
+            <h1 class="hero-title">A Secret Valentine's Story</h1>
+            
+            <p class="hero-subtitle">
+                In a world of billions, our paths crossed in the most unexpected way. 
+                Two secret meetings at your college, two moments that changed my life forever. 
+                This is my digital love letter to you, my beautiful Nida.
+            </p>
+            
+            <div class="heart-connector" style="font-size: 3rem; margin: 30px 0;">💫</div>
+            
+            <div class="secret-badge">
+                <i class="fas fa-lock"></i> Our Secret Story • Two Magical Encounters
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section id="story">
+        <h2 class="section-title">Two Meetings, Infinite Impact</h2>
+        <div class="timeline">
+            <div class="timeline-dot"></div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">First Meeting • That Unforgettable Day</div>
+                    <h3>The Day I Saw You</h3>
+                    <p>
+                        I still remember waiting outside your college, heart racing. 
+                        When you walked out, time stood still. Your smile, your eyes, 
+                        the way you carried yourself – everything about you captivated me. 
+                        That short drive together felt like a lifetime of happiness.
+                    </p>
+                    <div style="margin-top: 15px; color: var(--gold); font-style: italic;">
+                        "You appeared, and my world gained colors I never knew existed."
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">Second Meeting • The Confirmation</div>
+                    <h3>When I Knew For Sure</h3>
+                    <p>
+                        The second time I came to pick you up, I knew these feelings weren't just a phase. 
+                        Seeing you again, hearing your voice, sharing those precious moments – 
+                        it confirmed everything. You weren't just beautiful; you were everything 
+                        I never knew I needed.
+                    </p>
+                    <div style="margin-top: 15px; color: var(--gold); font-style: italic;">
+                        "Two meetings, and my heart had found its home."
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">Between Meetings • Every Day</div>
+                    <h3>Thinking of You Always</h3>
+                    <p>
+                        Though we've only met twice, you're in my thoughts every single day. 
+                        Wondering how you're doing, remembering your smile, imagining our next meeting. 
+                        Distance means nothing when someone means everything.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories
+    <section id="memories">
+        <h2 class="section-title">Moments Etched in Memory</h2>
+        <div class="memory-container">
+            <div class="memory-card">
+                <div class="memory-image">
+                    <img src="https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="First Meeting">
+                </div>
+                <div class="memory-text">
+                    <h3>The First Glance</h3>
+                    <p>
+                        I'll never forget the moment I first saw you walking out of your college. 
+                        You were wearing that beautiful outfit, and when our eyes met, 
+                        something inside me just knew. That drive together, though short, 
+                        felt like we had known each other forever.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="memory-card">
+                <div class="memory-image">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Second Meeting">
+                </div>
+                <div class="memory-text">
+                    <h3>The Confirmation</h3>
+                    <p>
+                        The second time wasn't any less magical. If anything, it was more. 
+                        Seeing you again confirmed everything I felt. Your laughter, your smile, 
+                        the way you talk – every moment was precious. Those few hours felt like 
+                        a lifetime of happiness compressed into perfect moments.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Why I Love You -->
+    <section id="reasons">
+        <h2 class="section-title">Why You, Nida?</h2>
+        <div class="reasons-grid">
+            <div class="reason-card">
+                <div class="reason-icon">✨</div>
+                <h3>Your Magical Presence</h3>
+                <p>From the moment I saw you, there was a light around you that drew me in and never let go.</p>
+            </div>
+            
+            <div class="reason-card">
+                <div class="reason-icon">😊</div>
+                <h3>That Unforgettable Smile</h3>
+                <p>Your smile could light up the darkest night. I think about it every single day.</p>
+            </div>
+            
+            <div class="reason-card">
+                <div class="reason-icon">💝</div>
+                <h3>Your Beautiful Soul</h3>
+                <p>It's not just your appearance – it's the kindness and warmth you radiate.</p>
+            </div>
+            
+            <div class="reason-card">
+                <div class="reason-icon">🎓</div>
+                <h3>Your Intelligence</h3>
+                <p>The way you carry yourself, your ambitions – everything about you inspires me.</p>
+            </div>
+            
+            <div class="reason-card">
+                <div class="reason-icon">🌟</div>
+                <h3>You're One of a Kind</h3>
+                <p>In a world full of people, you stand out like a diamond among stones.</p>
+            </div>
+            
+            <div class="reason-card">
+                <div class="reason-icon">💫</div>
+                <h3>My What If</h3>
+                <p>You make me wonder about all the beautiful possibilities life could hold.</p>
+            </div>
+        </div>
+        
+        <button id="showMoreBtn" class="password-btn" style="margin-top: 50px;">
+            Show Me More Reasons Why ❤️
+        </button>
+    </section>
+
+    <!-- Future Dreams -->
+    <section id="future">
+        <h2 class="section-title">Dreams of Us</h2>
+        <div class="secret-container" style="background: rgba(29, 53, 87, 0.8);">
+            <h3 style="color: var(--gold); font-size: 2rem; margin-bottom: 30px;">If Dreams Had Wings</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin: 40px 0;">
+                <div class="dream-item" style="text-align: center; padding: 25px; background: rgba(255, 255, 255, 0.05); border-radius: 15px;">
+                    <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">🎓</div>
+                    <h4 style="color: var(--gold); margin-bottom: 10px;">Graduation Day</h4>
+                    <p>To see you achieve your dreams and celebrate your success</p>
+                </div>
+                
+                <div class="dream-item" style="text-align: center; padding: 25px; background: rgba(255, 255, 255, 0.05); border-radius: 15px;">
+                    <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">🌅</div>
+                    <h4 style="color: var(--gold); margin-bottom: 10px;">Sunrise Together</h4>
+                    <p>Watching the first light of day with you by my side</p>
+                </div>
+                
+                <div class="dream-item" style="text-align: center; padding: 25px; background: rgba(255, 255, 255, 0.05); border-radius: 15px;">
+                    <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">💌</div>
+                    <h4 style="color: var(--gold); margin-bottom: 10px;">More Meetings</h4>
+                    <p>To create more beautiful memories together</p>
+                </div>
+            </div>
+            
+            <p style="font-style: italic; margin-top: 30px; color: rgba(255, 255, 255, 0.9);">
+                "I may have only met you twice, but I've imagined a thousand tomorrows with you."
+            </p>
+        </div>
+    </section>
+
+    <!-- Secret Message -->
+    <section id="secret">
+        <h2 class="section-title">A Secret Just For You</h2>
+        <div class="secret-container">
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                Nida, I have something special to ask you. To unlock it, enter the date of our first meeting:
+            </p>
+            <div class="password-form">
+                <input type="password" class="password-input" id="password" placeholder="MMDDYYYY">
+                <button class="password-btn" onclick="checkPassword()">Unlock My Heart 💖</button>
+            </div>
+            <div id="hidden-message" class="hidden-message">
+                <div style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;">💌</div>
+                <h3 style="color: var(--gold); font-size: 2rem; margin-bottom: 20px;">My Dearest Nida,</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                    These two meetings with you have been the most beautiful moments of my life. 
+                    Even though we've only met twice, you've captured my heart completely.
+                </p>
+                <div style="margin: 30px 0;">
+                    <div class="heart-connector" style="font-size: 3rem;">❤️</div>
+                </div>
+                <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary);">
+                    Would you do me the honor of being my Valentine?
+                </p>
+                <p style="margin-top: 20px; font-style: italic;">
+                    Even if just in spirit, until we meet again...
+                </p>
+                <div style="margin-top: 30px; font-size: 2rem; color: var(--gold);">
+                    🌹 💝 ✨
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter -->
+    <section id="letter">
+        <h2 class="section-title">My Heart in Words</h2>
+        <div style="max-width: 800px; background: rgba(26, 26, 46, 0.8); padding: 50px; border-radius: 30px; border: 1px solid rgba(255, 77, 109, 0.3); position: relative; backdrop-filter: blur(10px);">
+            <div style="position: absolute; top: 20px; right: 20px; font-size: 3rem; color: rgba(255, 77, 109, 0.3);">✉️</div>
+            
+            <div style="text-align: left; line-height: 1.9;">
+                <p style="margin-bottom: 25px; font-size: 1.1rem;">
+                    My Beautiful Nida,
+                </p>
+                
+                <p style="margin-bottom: 25px; font-size: 1.1rem;">
+                    They say the best things in life are unexpected. And you, my dear, 
+                    are the most beautiful unexpected gift life has given me. 
+                    Two meetings might seem like nothing to the world, but to me, 
+                    they were everything.
+                </p>
+                
+                <p style="margin-bottom: 25px; font-size: 1.1rem;">
+                    I remember every detail – how you smiled, what you said, 
+                    the way the light caught your eyes. Those moments replay in my mind 
+                    like my favorite song, never growing old, always bringing a smile to my face.
+                </p>
+                
+                <div style="background: rgba(255, 77, 109, 0.1); padding: 25px; border-radius: 15px; margin: 30px 0; border-left: 4px solid var(--primary);">
+                    <p style="font-style: italic; color: var(--gold); font-size: 1.2rem;">
+                        "Sometimes, you meet someone and you just know... 
+                        that person will be important in your life. That's how I felt with you."
+                    </p>
+                </div>
+                
+                <p style="margin-bottom: 25px; font-size: 1.1rem;">
+                    I don't know what the future holds, but I know I want you in mine. 
+                    Even if it's just as a beautiful memory, or perhaps as something more. 
+                    You've touched my soul in a way no one ever has.
+                </p>
+                
+                <p style="margin-bottom: 25px; font-size: 1.1rem;">
+                    This Valentine's Day, I may not be there with flowers or chocolates, 
+                    but I'm sending you all my love through this digital letter. 
+                    You deserve the world, Nida, and I hope one day I can be the one to give it to you.
+                </p>
+                
+                <p style="margin-top: 40px; font-size: 1.1rem;">
+                    Waiting for our third meeting,<br>
+                    With all my heart,
+                </p>
+                <p style="font-size: 2rem; font-family: 'Dancing Script', cursive; color: var(--primary); margin-top: 10px;">
+                    Kabir
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="signature">Kabir ❤️ Nida</div>
+        <p class="final-message">
+            Two meetings, infinite feelings. This Valentine's Day, I just wanted you to know 
+            that someone out there thinks you're the most amazing person they've ever met.
+        </p>
+        <div style="margin-top: 30px; font-size: 2rem; color: var(--primary);">
+            ✨ 💖 🌙
+        </div>
+        <p style="margin-top: 20px; color: rgba(255, 255, 255, 0.7);">
+            Made with endless love for my beautiful Nida
+        </p>
+    </footer>
+
+    <script>
+        // Create starry background
+        function createStars() {
+            const container = document.getElementById('stars-container');
+            for (let i = 0; i < 200; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                star.style.width = Math.random() * 3 + 'px';
+                star.style.height = star.style.width;
+                star.style.left = Math.random() * 100 + 'vw';
+                star.style.top = Math.random() * 100 + 'vh';
+                star.style.animationDelay = Math.random() * 3 + 's';
+                star.style.animationDuration = Math.random() * 2 + 2 + 's';
+                container.appendChild(star);
+            }
+        }
+
+        // Scroll animations
+        function checkVisibility() {
+            const items = document.querySelectorAll('.timeline-item, .memory-card, .reason-card');
+            
+            items.forEach(item => {
+                const rect = item.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    item.classList.add('visible');
+                }
+            });
+        }
+
+        // Password check (use your actual first meeting date)
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            // Change this to your actual first meeting date in MMDDYYYY format
+            const correctPassword = "05012025"; // Example: January 1, 2023
+            
+            if (password === correctPassword) {
+                const hiddenMessage = document.getElementById('hidden-message');
+                hiddenMessage.style.display = 'block';
+                document.getElementById('password').style.borderColor = '#4CAF50';
+                
+                // Celebration effect
+                for (let i = 0; i < 30; i++) {
+                    setTimeout(() => {
+                        createFloatingHeart();
+                    }, i * 100);
+                }
+                
+                // Add romantic message
+                setTimeout(() => {
+                    alert("💝 For you, my beautiful Nida. Happy Valentine's Day! 💝");
+                }, 1500);
+            } else {
+                document.getElementById('password').style.borderColor = 'red';
+                alert("Not quite right, but I believe in you! 💖\nHint: The day we first met (MMDDYYYY)");
+            }
+        }
+
+        // Floating hearts celebration
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '💖';
+            heart.style.position = 'fixed';
+            heart.style.fontSize = Math.random() * 25 + 20 + 'px';
+            heart.style.color = '#ff4d6d';
+            heart.style.zIndex = '10000';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.pointerEvents = 'none';
+            heart.style.textShadow = '0 0 10px rgba(255, 77, 109, 0.5)';
+            
+            document.body.appendChild(heart);
+            
+            const animation = heart.animate([
+                { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                { transform: `translateY(-100vh) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+            ], {
+                duration: Math.random() * 2000 + 2000,
+                easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+            });
+            
+            animation.onfinish = () => heart.remove();
+        }
+
+        // Show more reasons button
+        document.getElementById('showMoreBtn').addEventListener('click', function() {
+            const moreReasons = [
+                "The way you make ordinary moments feel extraordinary",
+                "Your dreams and ambitions inspire me",
+                "The hope you've planted in my heart",
+                "How you've changed my perspective on love",
+                "The beautiful mystery that you are",
+                "Your strength and determination",
+                "The way you carry grace and confidence",
+                "How you've become my favorite thought",
+                "The possibility of what could be",
+                "Simply because you're you"
+            ];
+            
+            const grid = document.querySelector('.reasons-grid');
+            
+            moreReasons.forEach((reason, index) => {
+                setTimeout(() => {
+                    const card = document.createElement('div');
+                    card.className = 'reason-card';
+                    card.innerHTML = `
+                        <div class="reason-icon">💫</div>
+                        <h3>Reason ${index + 7}</h3>
+                        <p>${reason}</p>
+                    `;
+                    grid.appendChild(card);
+                    
+                    setTimeout(() => {
+                        card.classList.add('visible');
+                    }, 300);
+                }, index * 200);
+            });
+            
+            // Hide button after showing more
+            this.style.display = 'none';
+        });
+
+        // Initialize everything
+        window.addEventListener('DOMContentLoaded', () => {
+            createStars();
+            checkVisibility();
+            
+            window.addEventListener('scroll', checkVisibility);
+            
+            // Add initial animation delays
+            document.querySelectorAll('.reason-card').forEach((card, index) => {
+                card.style.transitionDelay = (index * 0.1) + 's';
+            });
+            
+            // Add romantic background music suggestion
+            setTimeout(() => {
+                console.log("💖 For the best experience, play some romantic background music while viewing this!");
+            }, 2000);
+        });
+
+        // Add floating message
+        function showFloatingMessage() {
+            const messages = [
+                "Thinking of you, Nida 💝",
+                "Two meetings, infinite love ✨",
+                "You're my favorite thought 💫",
+                "Happy Valentine's, my beautiful Nida 🌹"
+            ];
+            
+            const message = messages[Math.floor(Math.random() * messages.length)];
+            const floatMsg = document.createElement('div');
+            floatMsg.textContent = message;
+            floatMsg.style.position = 'fixed';
+            floatMsg.style.bottom = '20px';
+            floatMsg.style.right = '20px';
+            floatMsg.style.background = 'rgba(255, 77, 109, 0.9)';
+            floatMsg.style.color = 'white';
+            floatMsg.style.padding = '10px 20px';
+            floatMsg.style.borderRadius = '20px';
+            floatMsg.style.zIndex = '10000';
+            floatMsg.style.fontFamily = "'Dancing Script', cursive";
+            floatMsg.style.fontSize = '1.2rem';
+            floatMsg.style.boxShadow = '0 5px 15px rgba(0,0,0,0.3)';
+            
+            document.body.appendChild(floatMsg);
+            
+            setTimeout(() => {
+                floatMsg.remove();
+            }, 5000);
+        }
+
+        // Show floating message every 30 seconds
+        setInterval(showFloatingMessage, 30000);
+    </script>
+</body>
+</html>
